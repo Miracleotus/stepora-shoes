@@ -1,42 +1,38 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Sparkles, Droplets, Palette, Video } from "lucide-react";
+import { ArrowRight, Sparkles, Footprints, Quote } from "lucide-react";
 import { motion, Variants } from "framer-motion";
 
 const categories = [
   {
-    icon: <Droplets size={28} />,
-    title: "Celestial Skincare",
-    desc: "Nutrient-dense serums and moisturizers that prep your canvas.",
+    icon: <Footprints size={28} />,
+    title: "The Men's Collection",
+    desc: "From boardroom-ready Oxfords to weekend-ready sneakers.",
   },
   {
     icon: <Sparkles size={28} />,
-    title: "Fluid-Wear Foundations",
-    desc: "Weightless coverage that mimics the texture of natural skin.",
-  },
-  {
-    icon: <Palette size={28} />,
-    title: "Astral Pigments",
-    desc: "A spectrum of high-shimmer and velvet-matte colors for eyes, lips, and cheeks.",
-  },
-  {
-    icon: <Video size={28} />,
-    title: "Bespoke Consultations",
-    desc: "Virtual shade matching and routine planning with our lead aesthetic specialists.",
+    title: "The Women's Collection",
+    desc: "From elegant stilettos to everyday flats that never compromise on style.",
   },
 ];
 
 const whyChooseUs = [
-  { title: "Performance Without Compromise", desc: "Our formulas are rigorously tested to ensure long-wear results that withstand the demands of your day." },
-  { title: "Clean & Ethical", desc: "We are strictly cruelty-free and prioritize sustainably sourced botanical ingredients over harsh synthetics." },
-  { title: "Inclusive Radiance", desc: "Our shade ranges are meticulously developed to ensure every skin tone finds its perfect, light-reflecting match." },
+  { title: "Premium Materials", desc: "We use top-tier, ethically sourced leather and sustainable fabrics." },
+  { title: "Cloud-Like Comfort", desc: "Every pair features custom orthopedic padding." },
+  { title: "Timeless Design", desc: "Footwear designed to outlast fast-fashion trends." },
 ];
 
 const process = [
-  { step: "1", title: "Ethical Sourcing", desc: "We partner with sustainable growers to harvest high-potency botanicals." },
-  { step: "2", title: "Lab Innovation", desc: "Our chemists refine these ingredients, ensuring they remain stable and effective." },
-  { step: "3", title: "Artful Design", desc: "Each product is housed in low-impact, luxury packaging designed to be as beautiful as it is functional." },
+  { step: "1", title: "Conceptualization", desc: "Our designers sketch modern silhouettes inspired by classic designs." },
+  { step: "2", title: "Material Selection", desc: "We hand-select premium leathers and durable outsoles." },
+  { step: "3", title: "Craftsmanship", desc: "Expert cobblers stitch and assemble each shoe with meticulous attention to detail." },
+  { step: "4", title: "Quality Control", desc: "Every pair is rigorously tested before it makes its way to your doorstep." },
+];
+
+const testimonials = [
+  { quote: "The most comfortable pair of Oxfords I've ever owned. Stepora completely changed how I feel after a long day at the office.", author: "Michael T." },
+  { quote: "I bought the ankle booties last fall, and they still look brand new. Incredible quality and so chic!", author: "Sarah L." },
 ];
 
 const fadeInUp: Variants = {
@@ -67,12 +63,12 @@ const staggerItem: Variants = {
 
 export default function HomePage() {
   return (
-    <main className="bg-[#4A4E69] text-white font-body">
+    <main className="bg-[#F4ECD8] text-[#5C3A21] font-body">
 
       {/* HERO */}
       <section className="min-h-screen flex flex-col justify-center items-center text-center px-6 pt-24 relative overflow-hidden">
         <div className="absolute inset-0 pointer-events-none"
-          style={{ backgroundImage: "radial-gradient(ellipse at center, rgba(224, 191, 184, 0.12) 0%, transparent 70%)" }} />
+          style={{ backgroundImage: "radial-gradient(ellipse at center, rgba(92, 58, 33, 0.08) 0%, transparent 70%)" }} />
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -80,14 +76,14 @@ export default function HomePage() {
           className="relative z-10 flex flex-col items-center"
         >
           <h1 className="font-display text-5xl md:text-7xl font-bold leading-tight mb-6 max-w-4xl">
-            Radiance in Every Flow.
+            Step Into Your Confidence.
           </h1>
-          <p className="text-brand-gray max-w-2xl text-lg mb-10 leading-relaxed">
-            Discover a new dimension of beauty. Cosmxflow Beauty combines celestial-grade ingredients with earthly elegance to create high-performance cosmetics that move with you.
+          <p className="text-[#5C3A21]/70 max-w-2xl text-lg mb-10 leading-relaxed">
+            Premium, handcrafted footwear for men and women. Experience the perfect harmony of timeless style and uncompromising comfort.
           </p>
           <Link
             href="/shop"
-            className="bg-[#E0BFB8] text-[#4A4E69] px-8 py-4 font-bold tracking-widest uppercase text-sm hover:bg-[#cdaaa3] transition-all inline-flex items-center gap-2 rounded-full"
+            className="bg-[#D4AF37] text-white px-8 py-4 font-bold tracking-widest uppercase text-sm hover:bg-[#c29b2b] transition-all inline-flex items-center gap-2 rounded-full"
           >
             Shop the Collection <ArrowRight size={16} />
           </Link>
@@ -103,15 +99,15 @@ export default function HomePage() {
         className="max-w-4xl mx-auto px-6 py-24 text-center"
       >
         <h2 className="font-display text-4xl md:text-5xl font-bold mb-6">
-          The Cosmxflow Philosophy
+          More Than Just Shoes.
         </h2>
-        <p className="text-brand-gray text-lg leading-relaxed">
-          Beauty should never be static; it should be a fluid expression of your inner light. Founded on the principle of &quot;Celestial Flow,&quot; our brand bridges the gap between professional-grade results and skin-loving formulas. We believe that what you put on your skin should be as ethereal and pure as the stars that inspire us. Every product is curated to enhance your natural features without masking your identity.
+        <p className="text-[#5C3A21]/70 text-lg leading-relaxed">
+          At Stepora Shoes, we believe that every great journey begins with the right step. Born from a passion for exceptional craftsmanship, our footwear is designed to carry you through life's milestones. We source the finest leathers and materials to create shoes that don't just look magnificent—they feel like they were made just for you.
         </p>
       </motion.section>
 
       {/* OUR SERVICES */}
-      <section className="bg-[#907F9F]/20 py-24 px-6">
+      <section className="bg-[#5C3A21]/5 py-24 px-6">
         <div className="max-w-6xl mx-auto">
           <motion.div 
             initial="initial"
@@ -120,10 +116,10 @@ export default function HomePage() {
             variants={fadeInUp}
           >
             <h2 className="font-display text-4xl md:text-5xl font-bold text-center mb-6">
-              Curated Cosmic Essentials
+              Find Your Perfect Fit.
             </h2>
-            <p className="text-brand-gray text-center mb-16 text-lg">
-              Cosmxflow Beauty offers a comprehensive range of beauty solutions designed for the modern individual:
+            <p className="text-[#5C3A21]/70 text-center mb-16 text-lg">
+              Explore our curated collections tailored for every occasion.
             </p>
           </motion.div>
           <motion.div 
@@ -131,19 +127,19 @@ export default function HomePage() {
             initial="initial"
             whileInView="whileInView"
             viewport={{ once: true, margin: "-50px" }}
-            className="grid md:grid-cols-2 lg:grid-cols-4 gap-6"
+            className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto"
           >
             {categories.map((c) => (
               <motion.div
                 variants={staggerItem}
                 key={c.title}
-              className="border border-white/10 p-6 hover:border-[#907F9F]/50 transition-all group rounded-2xl bg-white/2 hover:bg-white/5"
+              className="border border-[#5C3A21]/10 p-6 hover:border-[#D4AF37]/50 transition-all group rounded-2xl bg-[#5C3A21]/5 hover:bg-[#5C3A21]/10"
               >
-              <div className="text-[#907F9F] mb-4 group-hover:scale-110 transition-transform">
+              <div className="text-[#D4AF37] mb-4 group-hover:scale-110 transition-transform">
                   {c.icon}
                 </div>
                 <h3 className="font-display text-xl font-bold mb-3">{c.title}</h3>
-                <p className="text-brand-gray leading-relaxed text-sm">{c.desc}</p>
+                <p className="text-[#5C3A21]/70 leading-relaxed text-sm">{c.desc}</p>
               </motion.div>
             ))}
           </motion.div>
@@ -159,17 +155,8 @@ export default function HomePage() {
           variants={fadeInUp}
           className="font-display text-4xl font-bold text-center mb-16"
         >
-        The <span className="text-[#907F9F]">Cosmxflow Advantage</span>
+        The <span className="text-[#D4AF37]">Stepora Difference</span>
         </motion.h2>
-        <motion.p
-          initial="initial"
-          whileInView="whileInView"
-          viewport={{ once: true, margin: "-50px" }}
-          variants={fadeInUp}
-          className="text-brand-gray text-center max-w-3xl mx-auto mb-16 text-lg"
-        >
-          We set a new standard for clean beauty by focusing on three core pillars:
-        </motion.p>
         <motion.div 
           variants={staggerContainer}
           initial="initial"
@@ -180,14 +167,14 @@ export default function HomePage() {
           {whyChooseUs.map((item) => (
             <motion.div variants={staggerItem} key={item.title} className="flex flex-col items-center gap-4">
               <h3 className="font-display text-xl font-bold">{item.title}</h3>
-              <p className="text-brand-gray text-sm leading-relaxed">{item.desc}</p>
+              <p className="text-[#5C3A21]/70 text-sm leading-relaxed">{item.desc}</p>
             </motion.div>
           ))}
         </motion.div>
       </section>
 
       {/* PROCESS */}
-      <section className="bg-[#907F9F]/20 py-24 px-6">
+      <section className="bg-[#5C3A21]/5 py-24 px-6">
         <div className="max-w-4xl mx-auto">
           <motion.h2 
             initial="initial"
@@ -196,17 +183,8 @@ export default function HomePage() {
             variants={fadeInUp}
             className="font-display text-4xl font-bold text-center mb-16"
           >
-            From Concept to Constellation
+            From Sketch to Street.
           </motion.h2>
-          <motion.p
-            initial="initial"
-            whileInView="whileInView"
-            viewport={{ once: true, margin: "-50px" }}
-            variants={fadeInUp}
-            className="text-brand-gray text-center mb-16 text-lg"
-          >
-            Our development process is a labor of love and science:
-          </motion.p>
           <motion.div 
             variants={staggerContainer}
             initial="initial"
@@ -215,18 +193,50 @@ export default function HomePage() {
             className="space-y-8"
           >
             {process.map((p) => (
-              <motion.div variants={staggerItem} key={p.step} className="flex gap-8 items-start border-b border-white/10 pb-8">
-                <span className="font-display text-5xl font-bold text-[#907F9F]/60 shrink-0">
+              <motion.div variants={staggerItem} key={p.step} className="flex gap-8 items-start border-b border-[#5C3A21]/10 pb-8">
+                <span className="font-display text-5xl font-bold text-[#D4AF37]/60 shrink-0">
                   {p.step}
                 </span>
                 <div>
                   <h3 className="font-display text-2xl font-bold mb-2">{p.title}</h3>
-                  <p className="text-brand-gray leading-relaxed">{p.desc}</p>
+                  <p className="text-[#5C3A21]/70 leading-relaxed">{p.desc}</p>
                 </div>
               </motion.div>
             ))}
           </motion.div>
         </div>
+      </section>
+
+      {/* TESTIMONIALS */}
+      <section className="max-w-6xl mx-auto px-6 py-24">
+        <motion.h2 
+          initial="initial"
+          whileInView="whileInView"
+          viewport={{ once: true, margin: "-50px" }}
+          variants={fadeInUp}
+          className="font-display text-4xl font-bold text-center mb-16"
+        >
+          Words From Our Wearers.
+        </motion.h2>
+        <motion.div 
+          variants={staggerContainer}
+          initial="initial"
+          whileInView="whileInView"
+          viewport={{ once: true, margin: "-50px" }}
+          className="grid md:grid-cols-2 gap-8"
+        >
+          {testimonials.map((t, idx) => (
+            <motion.div variants={staggerItem} key={idx} className="bg-[#5C3A21]/5 border border-[#5C3A21]/10 p-8 rounded-2xl relative">
+              <Quote className="text-[#D4AF37]/30 absolute top-6 right-6" size={48} />
+              <p className="text-lg leading-relaxed text-[#5C3A21]/70 mb-6 relative z-10 italic">
+                &quot;{t.quote}&quot;
+              </p>
+              <div className="font-bold text-[#5C3A21] relative z-10">
+                — {t.author}
+              </div>
+            </motion.div>
+          ))}
+        </motion.div>
       </section>
 
       {/* FINAL CTA */}
@@ -238,17 +248,25 @@ export default function HomePage() {
         className="py-32 px-6 text-center"
       >
         <h2 className="font-display text-4xl md:text-6xl font-bold mb-6">
-          Step Into the Light.
+          Ready to Elevate Your Footwear?
         </h2>
-        <p className="text-brand-gray max-w-xl mx-auto mb-10 text-lg">
-          Join the Cosmxflow community and be the first to experience our seasonal drops and exclusive astral insights.
+        <p className="text-[#5C3A21]/70 max-w-xl mx-auto mb-10 text-lg">
+          Join the Stepora family today and enjoy 10% off your first order.
         </p>
-        <Link
-          href="/contact"
-          className="bg-[#E0BFB8] text-[#4A4E69] px-10 py-4 uppercase tracking-widest text-sm font-bold hover:bg-[#cdaaa3] transition-all inline-block rounded-full"
-        >
-          Sign Up for Radiant Updates
-        </Link>
+        <div className="flex flex-col sm:flex-row justify-center gap-4">
+          <Link
+            href="/shop"
+            className="bg-[#D4AF37] text-white px-10 py-4 uppercase tracking-widest text-sm font-bold hover:bg-[#c29b2b] transition-all inline-block rounded-full"
+          >
+            Shop Men
+          </Link>
+          <Link
+            href="/shop"
+            className="border border-[#D4AF37] text-[#D4AF37] px-10 py-4 uppercase tracking-widest text-sm font-bold hover:bg-[#D4AF37] hover:text-white transition-all inline-block rounded-full"
+          >
+            Shop Women
+          </Link>
+        </div>
       </motion.section>
 
     </main>
